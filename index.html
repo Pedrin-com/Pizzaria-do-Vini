@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bootstrap demo</title>
+    <link rel="stylesheet" href="./CSS/style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <div class="Header" id="inicio">
+      <h1 class="text-white fw-bold display-3 titulo">Delivery de Pizza</h1>
+      <div class="Header2">
+        <img
+          src="./IMG/LOGO DA PIZZA.png"
+          alt=""
+          width="100px"
+          height="100px"
+        />
+      </div>
+    </div>
+
+    <div class="navs row mt-4">
+      <nav>
+        <a class="B" href="#inicio">Inicio</a>
+
+        <a class="B" href="#sobre">Sobre</a>
+
+        <a class="B" href="#lugar">Lugares</a>
+
+        <a class="B" href="#cardapio">Cardapios</a>
+      </nav>
+    </div>
+
+    <div class="container" id="sobre">
+      <img
+        class="logo"
+        src="./IMG/Lugar.png"
+        alt=""
+        width="250px"
+        height="250px"
+      />
+      <div class="container2" >
+        <h2 class="text-black fw-bold">Quem somos</h2>
+        <p class="text-black fs-5">
+          Pizza gourmet e artesanal é um conceito focado em alta qualidade,
+          técnicas tradicionais e ingredientes selecionados. Diferente das
+          pizzarias tradicionais ou de fast-food, o foco está na experiência
+          gastronômica e na digestão leve.
+        </p>
+      </div>
+    </div>
+    <!-- ===== SECAO GALERIA (CAROUSEL) ===== -->
+    <!-- id="galeria": ancora para navegacao -->
+    <!-- py-5: padding vertical de 5 unidades -->
+    <!-- bg-dark: fundo escuro -->
+    <!-- text-white: texto branco -->
+    <section id="galeria" class="py-5 text-white">
+        <div class="container py-4">
+
+            <!-- text-center: centraliza texto -->
+            <!-- mb-5: margin-bottom de 5 unidades -->
+            <div class="text-center mb-5">
+                <!-- fw-bold: negrito -->
+                <!-- text-uppercase: maiusculas -->
+                <!-- text-light: texto claro (para usar sobre fundo escuro) -->
+                <h2 class="fw-bold text-uppercase text-light">A experiencia em nossa</h2>
+                <!-- text-warning: cor amarelo para destaque -->
+                <p class="text-warning">Conheça o nosso espaço e viva a tradição</p>
+                <!-- mx-auto: centraliza a barra decorativa -->
+                <!-- bg-warning: fundo amarelo -->
+                <div class="mx-auto bg-warning" style="width: 60px; height: 3px;"></div>
+            </div>
+
+            <!-- row: linha do grid -->
+            <!-- justify-content-center: centraliza conteudo -->
+            <div class="row justify-content-center">
+                <!-- col-lg-10: coluna de 10/12 em telas grandes+ (83.33%) -->
+                <div class="col-lg-10">
+                    <!-- carousel: classe base do componente carousel Bootstrap -->
+                    <!-- slide: efeito de transicao slide (padrao) -->
+                    <!-- carousel-fade: efeito de transicao fade (desvanecimento) -->
+                    <!-- shadow-lg: sombra grande -->
+                    <!-- data-bs-ride="carousel": auto-play do carousel ao carregar a pagina -->
+                    <div id="carouselBarbearia" class="carousel slide carousel-fade shadow-lg" data-bs-ride="carousel">
+
+                        <!-- carousel-indicators: container dos indicadores (bolinhas) do carousel -->
+                        <div class="carousel-indicators">
+                            <!-- type="button": elemento botao sem submissao -->
+                            <!-- data-bs-target="#carouselBarbearia": referencia ao carousel -->
+                            <!-- data-bs-slide-to="0": indice do slide (0 = primeiro) -->
+                            <!-- active: indica que este e o indicador ativo (inicial) -->
+                            <!-- aria-current="true": acessibilidade - indica elemento atual -->
+                            <!-- aria-label: label de acessibilidade -->
+                            <button type="button" data-bs-target="#carouselBarbearia" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#carouselBarbearia" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                            <button type="button" data-bs-target="#carouselBarbearia" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                        </div>
+
+                        <!-- carousel-inner: container do conteudo dos slides -->
+                        <!-- rounded: cantos arredondados -->
+                        <div class="carousel-inner rounded">
+
+                            <!-- SLIDE 1 -->
+                            <!-- carousel-item: item individual do carousel -->
+                            <!-- active: indica que este slide e o inicialmente visivel -->
+                            <!-- data-bs-interval="4000": tempo em milisegundos entre slides (4 segundos) -->
+                            <div class="carousel-item active" data-bs-interval="4000">
+                                <!-- d-block: display block -->
+                                <!-- w-100: width 100% (ocupa toda a largura do carousel) -->
+                                <img src="./IMG/SANTA CATARINA.png"d-block w-100" alt="Santa catarina" height="500px" width="700px">
+                                <!-- carousel-caption: legenda do slide -->
+                                <!-- d-none: display none (oculto por padrao) -->
+                                <!-- d-md-block: display block em telas medias+ (mostra apenas em telas maiores) -->
+                                <div class="carousel-caption d-none d-md-block" >
+                                    <!-- fw-bold: negrito -->
+                                    <!-- text-warning: cor amarelo destaque -->
+                                    <!-- text-uppercase: maiusculas -->
+                                    <h5 class="fw-bold text-warning text-uppercase">Santa catarina</h5>
+                                    <p>Venha visitar nosso primeiro restaurante na cidade mais nobre do Brasil</p>
+                                </div>
+                            </div>
+
+                            <!-- SLIDE 2 -->
+                            <div class="carousel-item" data-bs-interval="4000">
+                                <img src="./IMG/ambiente.jpg" alt="Campinas" width="700px" height="500px">
+                                <div class="carousel-caption d-none d-md-block">
+                                    <h5 class="fw-bold text-warning text-uppercase">Campinas/SP</h5>
+                                    <p>Sabores exclusivos Pratos com técnicas, ingredientes e temperos difíceis apenas em nossa pizzaia</p>
+                                </div>
+                            </div>
+
+                            <!-- SLIDE 3 -->
+                            <div class="carousel-item" data-bs-interval="4000">
+                                <img src="./IMG/São paulo.jpg" alt="Produtos de alta performance" width="700px" height="500px">
+                                <div class="carousel-caption d-none d-md-block">
+                                    <h5 class="fw-bold text-warning text-uppercase">São Paulo</h5>
+                                    <p>Quebre sua rotina saia de casa reduza o estresse do dia a dia e muda o seu foco mental venha nos visitar</p>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- carousel-control-prev: botao para slide anterior -->
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselBarbearia" data-bs-slide="prev">
+                            <!-- carousel-control-prev-icon: icone seta para esquerda -->
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <!-- visually-hidden: esconde visualmente mas mantem para leitores de tela (acessibilidade) -->
+                            <span class="visually-hidden">Anterior</span>
+                        </button>
+
+                        <!-- carousel-control-next: botao para proximo slide -->
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselBarbearia" data-bs-slide="next">
+                            <!-- carousel-control-next-icon: icone seta para direita -->
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Proximo</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    
+    <div class="cardapio" id="#cardapio">
+      
+      <div class="cardapio2">
+        <h2 class="text-black fw-bold" id="cardapio">
+          Mas quer uma dica de amigo? Venha nos visitar!
+        </h2>
+
+        <p class="text-black fs-5" id="pCardapio">
+          No nosso salão, a experiência é completa. Além de saborear a pizza
+          saindo direto do forno a lenha — com a massa incrivelmente crocante —,
+          você tem acesso ao nosso cardápio exclusivo do local. Só aqui você
+          aproveita nosso rodízio completo, drinks artesanais preparados na
+          hora, sobremesas especiais e sabores exclusivos que não aguentam a
+          viagem do delivery.
+        </p>
+     
+      </div>
+         <div class="cardapio3">
+          <img src="./IMG/cardapio.png" alt="" width="350px" height="350px" />
+        </div>
+    </div>
+
+    <script src="./JS/script.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

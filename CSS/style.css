@@ -1,0 +1,96 @@
+body {
+    display: flex;
+    width: auto;
+    flex-direction: column;
+
+}
+
+.Header {
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    padding: 10px;
+    align-items: center;
+    background-color: #ffa920;
+    justify-content: center;
+    width: 100%;
+
+}
+
+.titulo{
+    text-shadow: 0px 3px 6px rgba(0,0,0,0.15);
+}
+
+
+.container{
+    display: flex;
+    flex-direction: row;
+    background-color: #ffa920;
+    margin-top: 50px;
+    padding: 50px;
+    border-radius: 30px;
+    margin-bottom: 100px;
+}
+
+.logo{
+    border-radius: 30px;
+    margin-right: 100px;
+}
+
+
+.navs{
+    background-color: #ffa920;
+    margin: 15px;
+
+}
+
+.navs nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navs nav a {
+    margin: 15px;
+}
+
+.B{
+   
+    text-decoration: none;
+    color: #000;
+    background-color: aliceblue;
+    padding: 5px;
+    border-radius: 7px;
+}
+
+
+.cardapio{
+    background-color:#ffa920;
+    margin: 50px;
+    border-radius: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    
+
+}
+.cardapio2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#cardapio{
+    font-size: 30px;
+    text-align: center;
+}
+
+p{
+    text-align: center;
+}
+
+h2{
+   
+    text-align: center;
+}
+
